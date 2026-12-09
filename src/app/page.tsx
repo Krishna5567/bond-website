@@ -1,6 +1,8 @@
 'use client';
 
 import React, { useState } from 'react';
+import AdsterraNativeBanner from '@/components/AdsterraNativeBanner';
+import { ADSTERRA } from '@/lib/adsterra';
 
 const YOUTUBE_CHANNEL_URL = 'https://youtube.com/@krishnatech-ind?si=divbfYPKeEpRVIB1';
 const INSTALLER_DOWNLOAD_URL = 'https://github.com/Krishna5567/BOND/releases/download/v1.0.0/Bond-Setup-x64.exe';
@@ -402,6 +404,9 @@ export default function InstallBondPage() {
         </div>
       </section>
 
+      {/* ADSTERRA NATIVE BANNER & PARTNER OFFERS */}
+      <AdsterraNativeBanner />
+
       {/* STEP-BY-STEP INSTALLATION INSTRUCTIONS */}
       <section className="max-w-5xl mx-auto px-4 sm:px-8 py-12">
         <div className="text-center max-w-2xl mx-auto mb-12">
@@ -656,6 +661,14 @@ export default function InstallBondPage() {
           </div>
 
           <div className="flex items-center gap-6">
+            <a
+              href={ADSTERRA.smartlinkUrl}
+              target="_blank"
+              rel="noopener noreferrer sponsored"
+              className="hover:text-[#10B981] transition-colors"
+            >
+              Partner Offers
+            </a>
             <a
               href={YOUTUBE_CHANNEL_URL}
               target="_blank"

@@ -63,6 +63,9 @@ export const metadata: Metadata = {
     icon: SITE.logoPath,
     apple: SITE.logoPath,
   },
+  verification: {
+    google: 'VcrP5cQvuiAtZ5gHMRc3tD_mQG5yHrG2vxs0Ud6xLZg',
+  },
   category: 'DeveloperApplication',
 };
 

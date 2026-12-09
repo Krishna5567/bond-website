@@ -3,10 +3,11 @@
 import React, { useState } from 'react';
 import AdsterraNativeBanner from '@/components/AdsterraNativeBanner';
 import { ADSTERRA } from '@/lib/adsterra';
+import { SITE } from '@/lib/site';
 
-const YOUTUBE_CHANNEL_URL = 'https://youtube.com/@krishnatech-ind?si=divbfYPKeEpRVIB1';
-const INSTALLER_DOWNLOAD_URL = 'https://github.com/Krishna5567/BOND/releases/download/v1.0.0/Bond-Setup-x64.exe';
-const PORTABLE_DOWNLOAD_URL = 'https://github.com/Krishna5567/BOND/releases/download/v1.0.0/Bond-Portable-x64.exe';
+const YOUTUBE_CHANNEL_URL = SITE.youtubeUrl;
+const INSTALLER_DOWNLOAD_URL = SITE.installerDownloadUrl;
+const PORTABLE_DOWNLOAD_URL = SITE.portableDownloadUrl;
 
 export default function InstallBondPage() {
   const [activeTab, setActiveTab] = useState<'claude' | 'gemini' | 'fleet'>('claude');
@@ -71,6 +72,7 @@ export default function InstallBondPage() {
         </div>
       </header>
 
+      <main>
       {/* Hero Section */}
       <section className="relative overflow-hidden pt-12 pb-16 px-4 sm:px-8 border-b border-[#1B3B2B]/60">
         {/* Ambient Glows */}
@@ -647,6 +649,7 @@ export default function InstallBondPage() {
           </div>
         </div>
       </section>
+      </main>
 
       {/* FOOTER */}
       <footer className="border-t border-[#1B3B2B] bg-[#0a0f0d] py-10 px-4 sm:px-8 text-xs text-[#9CA3AF]">
